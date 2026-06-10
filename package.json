@@ -1,0 +1,27 @@
+{
+  "name": "musicintel-backend",
+  "version": "1.0.0",
+  "description": "Backend MusicIntel — génération de dossiers d'intelligence musicale via l'API Anthropic (clé API côté serveur).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "scheduler": "node scheduler.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cron": "^3.0.3",
+    "p-limit": "^5.0.0"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.9.13"
+  },
+  "author": "Saurel Christophe",
+  "license": "SEE LICENSE IN ../LICENSE"
+}
